@@ -1,0 +1,266 @@
+# Aircraft Detection System - .gitignore
+# ========================================
+
+# ============================================================================
+# Python
+# ============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Typing
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Profiling
+.prof
+prof/
+
+# ============================================================================
+# Virtual Environments
+# ============================================================================
+
+venv/
+.venv/
+ENV/
+env/
+.env
+env.bak/
+venv.bak/
+pythonenv*/
+.conda/
+conda-env/
+
+# ============================================================================
+# IDE / Editor
+# ============================================================================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# Eclipse
+.project
+.pydevproject
+.settings/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ============================================================================
+# Data & Media Files
+# ============================================================================
+
+# Raw data directory
+data/raw/
+
+# Downloaded datasets
+datasets/
+data/VisDrone/
+data/coco/
+data/custom/
+
+# Image files (keep examples separate)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ============================================================================
+# Model Files
+# ============================================================================
+
+# PyTorch model files
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.engine
+models/*.tflite
+
+# Checkpoints
+*.ckpt
+checkpoints/
+
+# YOLO downloads (allow yolov8n.pt for setup)
+!models/.gitkeep
+
+# ============================================================================
+# Training Runs & Results
+# ============================================================================
+
+# YOLO training runs
+runs/
+wandb/
+
+# Results directory
+results/
+!results/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# TensorBoard
+tensorboard/
+events.out.tfevents.*
+
+# ============================================================================
+# Temporary Files
+# ============================================================================
+
+# Temp files
+temp_*.jpg
+temp_*.png
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================================================================
+# Secrets & Environment
+# ============================================================================
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# API keys / credentials
+secrets.yaml
+secrets.json
+credentials.json
+*.pem
+*.key
+
+# ============================================================================
+# Documentation Build
+# ============================================================================
+
+docs/_build/
+site/
+.mkdocs/
+
+# ============================================================================
+# Miscellaneous
+# ============================================================================
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Docker
+.docker/
+
+# Package manager
+node_modules/
+package-lock.json
+yarn.lock
